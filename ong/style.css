@@ -1,3 +1,4 @@
+
 body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
 
 header { background-color: #43a515; color: rgb(255, 255, 255); text-align: center; padding: 1em; }
@@ -21,3 +22,19 @@ input, select { padding: 0.5em; width: 100%; box-sizing: border-box; }
 button { background-color: #4CAF50; color: white; padding: 0.5em; border: none; cursor: pointer; }
 
 button:hover { background-color: #45a049; }
+
+
+.login-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 10px 10px 30px rgb(0, 0, 0);
+  text-align: center;
+  width: 90%;
+  max-width: 320px;
+  margin: 60px auto;
+}
+
+
+
+
