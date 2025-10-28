@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login de acesso</title>
+    <title>Login - ONG</title>
      <link rel="stylesheet" href="style.css">
     
      
@@ -27,23 +27,31 @@
         <a href="login.html">Login</a>
     </nav>
   <main> 
-    
 
     <div class="login-container">
-    
-    Digite seu ID <input type="text" id="username" placeholder="Usuário">
-    Digite sua Senha <input type="password" id="password" placeholder="Senha">
-    <button onclick="login()">Entrar</button>
-    <p id="message"></p>
-  </div>
-    
-    <img src="imagens/acesso.png" alt="acesso">
-   
+        <h2>Login</h2>
+        <form onsubmit="return login(event)">
+            <label for="username">Usuário:</label>
+            <input type="text" id="username" required>
+            
+            <label for="password">Senha:</label>
+            <input type="password" id="password" required>
+            
+            <label for="role">Papel:</label>
+            <select id="role" required>
+                <option value="">Selecione...</option>
+                <option value="admin">Administrador</option>
+                <option value="gerente">Gerente</option>
+                <option value="voluntario">Voluntário</option>
+            </select>
+            
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="message"></p>
+    </div>
     
   </main>
-
-     
-     
+  
 </head>
 
     <footer><p>&copy; 2025 Organização Social. Todos os direitos reservados.</p></footer>

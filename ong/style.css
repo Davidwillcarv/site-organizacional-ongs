@@ -1,5 +1,73 @@
 
-body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+html {
+  scroll-behavior: smooth;
+}
+body {
+            font-family: Arial, sans-serif;
+            background-color: fffff;
+            margin: auto;
+            padding: 35;
+        }
+        .equipes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); /* Responsivo: adapta ao tamanho da tela */
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .card-equipe {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgb(0, 0, 0);
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            aspect-ratio: 1; /* Mantém quadrado */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            text-align: center;
+        }
+        .card-equipe:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+       
+        .nome-equipe {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #000000;
+        }
+        .cargo-equipe {
+            color: #000000;
+            font-size: 0.8em;
+        }
+        .detalhes-equipe {
+            display: none; /* Escondido por padrão */
+            margin-top: 10px;
+            padding: 10px;
+            background: #e9f7ef;
+            border-radius: 5px;
+            width: 100%;
+        }
+        .detalhes-equipe.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        /* Responsivo para mobile */
+        @media (max-width: 600px) {
+            .equipes-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+  
 
 header { background-color: #43a515; color: rgb(255, 255, 255); text-align: center; padding: 1em; }
 
@@ -34,6 +102,7 @@ button:hover { background-color: #45a049; }
   max-width: 320px;
   margin: 60px auto;
 }
+
 
 
 
